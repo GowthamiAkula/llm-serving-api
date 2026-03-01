@@ -36,7 +36,7 @@ llm-serving-api/
 ## 1️⃣ Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/GowthamiAkula/llm-serving-api.git
 cd llm-serving-api
 ````
 
